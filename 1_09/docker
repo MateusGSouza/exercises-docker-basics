@@ -1,0 +1,1 @@
+run -d -v /home/mateusg/projects/exercises-docker-basics/1_09/service.log:/usr/src/app/text.log devopsdockeruh/simple-web-service
